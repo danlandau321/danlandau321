@@ -1,6 +1,6 @@
 ### Dan Landau
 
-Marketing lead at AI Fund — brand, PR, and go-to-market for an AI venture studio.
+Marketing lead at Andrew Ng's AI Fund venture studio — advising startups on brand, PR, and go-to-market.
 
 Also an artist. Fearless Portraits (danlandau.net) is a book I published of ink portraits on vintage maps, telling stories of women who changed the world.
 
